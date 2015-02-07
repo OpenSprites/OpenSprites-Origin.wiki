@@ -16,3 +16,5 @@
 15. You are now on the `index.php` page of the OpenSprites website. WampServer makes it possible to execute PHP code, a server side language. Because of this, PHP pages will load properly in your browser, and PHP imports will work correctly.
 
 NOTE: If you are running other server software, such as the Minecraft server or Skype, WampServer may fail to load all it's necessary services. You can tell if this is the case if the W taskbar icon stays red or orange.
+
+NOTE: You may edit files while WampServer is running. If you want to see changes you have made, save the file and right-click the W taskbar icon, and click refresh. Then reload the page in your browser using `F5` or the refresh icon.
