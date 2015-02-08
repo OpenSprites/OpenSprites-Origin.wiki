@@ -17,4 +17,4 @@
 
 NOTE: If you are running other server software, such as the Minecraft server or Skype, WampServer may fail to load all it's necessary services. You can tell if this is the case if the W taskbar icon stays red or orange.
 
-NOTE: You may edit files while WampServer is running. If you want to see changes you have made, save the file and right-click the W taskbar icon, and click refresh. Then reload the page in your browser using `F5` or the refresh icon.
+NOTE: You may edit files while WampServer is running. If you want to see changes you have made, save the file and press `F5` or the refresh icon near your URL bar.
