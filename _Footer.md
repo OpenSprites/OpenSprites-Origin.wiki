@@ -1,0 +1,1 @@
+If you need anymore help, contact us using the methods listed at the [OpenSprites website](http://opensprites.gwiddle.co.uk).
